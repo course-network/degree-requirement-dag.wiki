@@ -1,0 +1,28 @@
+Here are a list of the top majors by number of enrolled students at OSU during fall, 2018 ([source](https://institutionalresearch.oregonstate.edu/sites/institutionalresearch.oregonstate.edu/files/enroll-fall-2018.pdf)):
+
+ Undergraduate
+1. Computer Science* (1) 2,913
+2. Business Administration* (2) 1,789
+3. Mechanical Engineering* (3) 1,540
+4. Biology (4) 966
+5. Kinesiology (5) 931
+6. Psychology (7) 928
+7. Human Development and Family Sciences (6) 823
+8. Fisheries and Wildlife Services (10) 732
+9. BioHealth Sciences (9) 721
+10. Electrical and Computer Engineering* (8) 689
+ *Includes Pre-Majors
+
+
+ Graduate / First Professional
+1. Pharmacy, Doctor of Pharmacy (4-year) (1) 365
+2. Computer Science (2) 323
+3. Business Administration* (5) 290
+4. Veterinary Medicine - DVM (3) 256
+5. Electrical and Computer Engineering (4) 231
+6. Public Health (6) 210
+7. Civil Engineering (8) 190
+8. Mechanical Engineering (7) 183
+9. Counseling (10) 138
+10. Chemistry (9) 122
+ *Includes Pre-MBA 
