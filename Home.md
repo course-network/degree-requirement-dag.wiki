@@ -42,4 +42,14 @@ Top academic units by number of dependencies
 9.  Computer Science (CS) 95
 10. Art (ART) 78
 
-
+Top academic units by number of cross-departmental dependencies
+ 1 Biology                         BI         409
+ 2 Math                            MTH        263
+ 3 Chemistry                       CH         197
+ 4 Business Administration         BA         148
+ 5 Engineering Science             ENGR       119
+ 6 Statistics                      ST          72
+ 7 Biochemistry and Biophysics     BB          66
+ 8 Physics                         PH          47
+ 9 Mechanical Engineering          ME          36
+10 Economics                       ECON        31
