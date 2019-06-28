@@ -26,3 +26,20 @@ Here are a list of the top majors by number of enrolled students at OSU during f
 9. Counseling (10) 138
 10. Chemistry (9) 122
  *Includes Pre-MBA 
+
+
+***
+Top academic units by number of dependencies
+
+1.  Biology (BI) 522
+2.  Math (MTH) 393
+3.  Chemistry (CH) 282
+4.  Business Administration (BA) 280
+5.  Engineering Science (ENG) 129
+6.  Statistics (ST) 124
+7.  Mechanical Engineering (ME) 117
+8.  Biochemistry and Biophysics (BB) 107
+9.  Computer Science (CS) 95
+10. Art (ART) 78
+
+
