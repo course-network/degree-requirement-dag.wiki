@@ -18,9 +18,9 @@ There are several OR nodes with a massive number of interchangeable courses.
 
 
 
-The top two courses are a cross listed as PSY 466 / WGSS 466 [* fat studies](https://classes.oregonstate.edu/?keyword=WGSS%20466&srcdb=999999), for which the following pre-requisites exist:  
+The top two courses are a cross listed as PSY 466 / WGSS 466 [[* fat studies|https://classes.oregonstate.edu/?keyword=WGSS%20466&srcdb=999999]], for which the following pre-requisites exist:  
 Prerequisites: WS 223, 223H, 224, WGSS 240, 262, 262H, 270, 280, 280H, 321, 325, 325H, 340, 340H, 350, 360, 360H, 364, 364H, 373, 375, 380 or 380H.
 
-NR455 [Natural Resource Decision Making](https://classes.oregonstate.edu/?keyword=NR%20455&srcdb=999999) has the next most optional pre-requisites:
+NR455 [[Natural Resource Decision Making|https://classes.oregonstate.edu/?keyword=NR%20455&srcdb=999999]] has the next most optional pre-requisites:
 Prerequisites: FES 485 and (BI 371, 373, ENSC 479, FE 460, FES 486, FOR 460, FW 435, 439, 454, 497, GEOG 323, HORT 318, SOIL 395 or WR 462).
 
