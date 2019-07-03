@@ -1,3 +1,5 @@
+## Majors
+
 Here are a list of the top majors by number of enrolled students at OSU during fall, 2018 ([source](https://institutionalresearch.oregonstate.edu/sites/institutionalresearch.oregonstate.edu/files/enroll-fall-2018.pdf)):
 
  Undergraduate
@@ -29,6 +31,9 @@ Here are a list of the top majors by number of enrolled students at OSU during f
 
 
 ***
+## Academic Units
+The prefixes for a course is the "academic unit".  The following summaries were identified using the course network data, without OR nodes.  The academic unit with the most single-course dependencies (no OR logic present), is MTH.
+
 Top academic units by number of dependencies
 
 1.  Biology (BI) 522
