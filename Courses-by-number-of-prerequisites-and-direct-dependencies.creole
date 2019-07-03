@@ -1,0 +1,27 @@
+Courses that have a large number of prerequisites (in-degree):  
+
+
+
+There are several OR nodes with a massive number of interchangeable courses.
+|  | OR | n  | course   |
+|---|---|----|---|
+| 1  | OR 1066 | 23 | PSY 466  |
+| 2  | OR 1187 | 23 | WGSS 466 |
+| 3  | OR 953  | 14 | NR 455   |
+| 4  | OR 1211 | 13 | WR 383   |
+| 5  | OR 1156 | 11 | SOIL 395 |
+| 6  | OR 524  | 10 | OR 524   |
+| 7  | OR 855  | 10 | OR 855   |
+| 8  | OR 450  | 9  | CROP 433 |
+| 9  | OR 171  | 8  | BI 347   |
+| 10 | OR 335  | 8  | OR 335   |
+
+
+
+The top two courses are a cross listed as PSY 466 / WGSS 466 [* fat studies](https://classes.oregonstate.edu/?keyword=WGSS%20466&srcdb=999999), for which the following pre-requisites exist:  
+Prerequisites: WS 223, 223H, 224, WGSS 240, 262, 262H, 270, 280, 280H, 321, 325, 325H, 340, 340H, 350, 360, 360H, 364, 364H, 373, 375, 380 or 380H.
+
+NR455 [Natural Resource Decision Making](https://classes.oregonstate.edu/?keyword=NR%20455&srcdb=999999) has the next most optional pre-requisites:
+Prerequisites: FES 485 and (BI 371, 373, ENSC 479, FE 460, FES 486, FOR 460, FW 435, 439, 454, 497, GEOG 323, HORT 318, SOIL 395 or WR 462).
+A minimum grade of D- is required in FES 485, BI 371, BI 373, ENSC 479, FE 460, FES 486, FOR 460, FW 435, FW 439, FW 454, FW 497, GEOG 323, HORT 318, SOIL 395 and WR 462.
+
